@@ -41,5 +41,5 @@ i=0
 while i<len(plainText):
     cipher.append(alphabet[cipherText1[i]])
     i+=1
-print("Cipher Text:".join(cipher))
+print("Cipher Text:","".join(cipher))
     
